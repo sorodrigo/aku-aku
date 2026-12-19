@@ -1,3 +1,5 @@
+Read and use the Tau skills in every session.
+
 # Writing
 
 Apply these rules both to written documents and to every conversation with me, including replies, progress updates, questions, explanations, and handoffs.

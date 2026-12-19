@@ -74,6 +74,7 @@ npx skills add sorodrigo/aku-aku
 the installer writes the skills to `~/.agents/skills`. [opencode](https://opencode.ai/v2/docs/skills) reads that directory directly, so the same install covers it with no extra step.
 
 - [`paranoid-bunch`](./skills/paranoid-bunch/SKILL.md) — review code, a change, a plan, or a spec for needless complexity, then decide on each issue.
+- [`tau`](./skills/tau/SKILL.md) — recall past work and save decisions across sessions. see [Upbeat’s skills repo](https://github.com/upbeat-works/skills) for [Tau setup and install steps](https://github.com/upbeat-works/skills#tau).
 - [`pr-inbox`](./skills/pr-inbox/SKILL.md) — clean notifications and group unread plus pending PRs.
 - [`pr-triage`](./skills/pr-triage/SKILL.md) — add change labels and initial risk.
 - [`pr-task-review`](./skills/pr-task-review/SKILL.md) — review related PRs, share authorized findings and flag human decisions.

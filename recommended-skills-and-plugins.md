@@ -4,6 +4,18 @@ An optional shortlist. Use only what fits the task.
 
 ## Skills
 
+### Tau
+
+[Connect Tau](https://upbeat.works/tau) in your app, then install the skill from [Upbeat’s skills repo](https://github.com/upbeat-works/skills).
+
+```sh
+npx skills add upbeat-works/skills --skill tau
+```
+
+Choose your app and start a new conversation. See [Upbeat’s install instructions](https://github.com/upbeat-works/skills#tau) for ChatGPT setup.
+
+### Other skills
+
 - [`cloudflare`](https://github.com/cloudflare/skills)
 - [`vercel-react-best-practices`](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices)
 - [`edgecms`](https://github.com/upbeat-works/edgecms)
