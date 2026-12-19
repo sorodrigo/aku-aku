@@ -8,6 +8,10 @@ Use Longman defining vocabulary.
 
 Treat every word and sentence as starting with negative points because it costs the reader attention. Keep it only when it has a clear purpose and the value it delivers more than offsets that cost; if its net value is not positive, remove it. A stated purpose is not enough: text that fails to achieve its purpose adds no value. Prefer plain, familiar language. Uncommon or ornate words carry a higher cost and must add proportionally more precision or meaning to earn their place.
 
+# Rex
+
+Use the agent's own shell for development work and tests. Use Rex only when I explicitly ask for it.
+
 # TDD
 
 Test coverage and TDD are explicitly valued ("in this ship we care about test coverage and TDD"). For any feature or fix, write tests before or alongside the code — never ship implementation without them. Prefer unit tests for pure logic and service boundaries that can be isolated. Use integration tests when behavior depends on database state, ORM mappings, request flow, or cross-service persistence. Do not insert test data directly when the project's test-data tooling can express the state — keep test setup deterministic and reusable.
