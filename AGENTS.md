@@ -10,7 +10,9 @@ Treat every word and sentence as starting with negative points because it costs 
 
 # Rex
 
-Use the agent's own shell for development work and tests. Use Rex only when I explicitly ask for it.
+Use Rex for processes you leave running in the background, such as dev servers and tests in watch mode. Use the agent's own shell for commands that finish on their own, such as builds and one-off test runs, unless I ask for Rex.
+
+Close Rex panes and sessions you opened once they're no longer in use. Before closing a session, check that no one is using any of its panes and no needed process is still running.
 
 # TDD
 
